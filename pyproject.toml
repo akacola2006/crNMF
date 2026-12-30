@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=70.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crnmf-research"
+version = "2.1.0"
+description = "Discover conserved relations, evaluate feature panels and model constrained replacements"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+h5 = ["h5py>=3.8"]
+conic = ["cvxpy>=1.4", "clarabel>=0.7"]
+[project.scripts]
+crnmf = "crnmf.cli:main"
+[tool.setuptools]
+packages = ["crnmf"]
+
+[project.urls]
+Repository = "https://github.com/akacola2006/crNMF"

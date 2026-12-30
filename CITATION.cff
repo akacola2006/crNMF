@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite crNMF and the version used for your analysis."
+title: "crNMF: Discovering conserved relationships beyond their molecular carriers"
+type: software
+authors:
+  - name: "crNMF contributors"
+version: "2.1.0"
+date-released: 2026-12-30
+repository-code: "https://github.com/akacola2006/crNMF"
+url: "https://github.com/akacola2006/crNMF/releases/tag/v2.1.0"
